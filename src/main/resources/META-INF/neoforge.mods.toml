@@ -4,11 +4,11 @@ license="GNU General Public License version 3 (GPLv3)"
 
 [[mods]]
 modId="llamamod"
-version="1.4.1+mc26.3"
+version="1.4.1+mc1.21.1"
 displayName="LlamaBlocks"
 updateJSONURL="https://raw.githubusercontent.com/Omegabird113/llamamod/refs/heads/master/updates.json"
 displayURL="https://omegabird113.github.io/llamamod/"
-bannerFile="llamamod:textures/llamamod_logo.png"
+logoFile="logo.png"
 credits="Made with MCreator 2026.3.48716"
 authors="Omegabird113"
 description="LlamaBlocks is a complex, multi-year long development, MCreator mod which adds a ton of features. These include 702 variants of custom building blocks, the complex Computer block with a calculator and much more, a password system for improved game-immersion, many custom storage items, a custom Banana farming item with some cool gimmicks, a custom damaging fluid named Acid, and more!"
@@ -23,14 +23,14 @@ description="LlamaBlocks is a complex, multi-year long development, MCreator mod
 [[dependencies.llamamod]]
     modId="neoforge"
     type="required"
-    versionRange="[26.3.0.99,)"
+    versionRange="[21.1.265,)"
     ordering="AFTER"
     side="BOTH"
 
 [[dependencies.llamamod]]
     modId="minecraft"
     type="required"
-    versionRange="[26.3]"
+    versionRange="[1.21.1]"
     ordering="AFTER"
     side="BOTH"
 

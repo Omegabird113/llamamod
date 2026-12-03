@@ -7,9 +7,15 @@
     "aaa"
   ],
   "key": {
-    "a": "minecraft:diamond",
-    "b": "minecraft:netherrack",
-    "c": "llamamod:golden_banana_upgrade"
+    "a": {
+      "item": "minecraft:diamond"
+    },
+    "b": {
+      "item": "minecraft:netherrack"
+    },
+    "c": {
+      "item": "llamamod:golden_banana_upgrade"
+    }
   },
   "result": {
     "id": "llamamod:golden_banana_upgrade",
