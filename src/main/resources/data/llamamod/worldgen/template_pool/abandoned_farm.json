@@ -1,5 +1,4 @@
 {
-  "name": "llamamod:abandoned_farm",
   "fallback": "minecraft:empty",
   "elements": [
     {
@@ -13,9 +12,7 @@
             {
               "processor_type": "minecraft:block_ignore",
               "blocks": [
-                {
-                  "Name": "minecraft:structure_block"
-                }
+                "minecraft:structure_block"
               ]
             }
           ]

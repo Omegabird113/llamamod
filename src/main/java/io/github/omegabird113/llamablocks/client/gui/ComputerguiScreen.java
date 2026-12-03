@@ -47,8 +47,8 @@ public class ComputerguiScreen extends AbstractContainerScreen<ComputerguiMenu> 
 	private static final Identifier BACKGROUND = Identifier.parse("llamamod:textures/screens/computergui.png");
 	private static final Identifier IMAGE_0 = Identifier.parse("llamamod:textures/screens/logo_16_border.png");
 
-	public ComputerguiScreen(ComputerguiMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 256, 145);
+	public ComputerguiScreen(ComputerguiMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 256, 145);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

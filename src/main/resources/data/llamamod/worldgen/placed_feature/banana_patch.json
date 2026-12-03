@@ -16,9 +16,7 @@
       "type": "minecraft:block_predicate_filter",
       "predicate": {
         "type": "minecraft:would_survive",
-        "state": {
-          "Name": "llamamod:banana_plant"
-        }
+        "state": "llamamod:banana_plant"
       }
     },
     {

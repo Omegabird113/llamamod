@@ -115,6 +115,8 @@ public class SecurestorageblockBlockEntity extends RandomizableContainerBlockEnt
 
 	@Override
 	public boolean canPlaceItemThroughFace(int index, ItemStack itemstack, @Nullable Direction direction) {
+		if (this.getItem(index).getCount() >= this.getMaxStackSize(itemstack))
+			return false;
 		return this.canPlaceItem(index, itemstack);
 	}
 

@@ -54,7 +54,7 @@ public class AcidFluidExtension {
 				Entity entity = camera.entity();
 				Level world = entity.level();
 				fogData.environmentalStart = 0.38f;
-				fogData.environmentalEnd = Math.min(16.04f, renderDistance);
+				fogData.environmentalEnd = Math.min(16.04f, renderDistance * 16);
 			}
 		}, LlamamodModFluidTypes.ACID_TYPE);
 	}

@@ -29,8 +29,8 @@ public class PasswordsNotSupportedGUIScreen extends AbstractContainerScreen<Pass
 	private static final Identifier BACKGROUND = Identifier.parse("llamamod:textures/screens/passwords_not_supported_gui.png");
 	private static final Identifier IMAGE_0 = Identifier.parse("llamamod:textures/screens/error.png");
 
-	public PasswordsNotSupportedGUIScreen(PasswordsNotSupportedGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 164, 50);
+	public PasswordsNotSupportedGUIScreen(PasswordsNotSupportedGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 164, 50);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

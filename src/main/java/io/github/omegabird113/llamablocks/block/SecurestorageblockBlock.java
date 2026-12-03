@@ -21,14 +21,16 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
+import io.github.omegabird113.llamablocks.world.inventory.DoubleSecureStoorafeBlockGuiMenu;
 import io.github.omegabird113.llamablocks.procedures.OpenAuthGUIProcedureProcedure;
+import io.github.omegabird113.llamablocks.init.LlamamodModMenus;
 import io.github.omegabird113.llamablocks.block.entity.SecurestorageblockBlockEntity;
 
-public class SecurestorageblockBlock extends Block implements EntityBlock {
+public class SecurestorageblockBlock extends Block implements EntityBlock, LlamamodModMenus.BoundBlock {
 	public static final EnumProperty<Direction> FACING = DirectionalBlock.FACING;
 
 	public SecurestorageblockBlock(BlockBehaviour.Properties properties) {
-		super(properties.mapColor(MapColor.SNOW).sound(SoundType.METAL).strength(24f, 89f).requiresCorrectToolForDrops().pushReaction(PushReaction.BLOCK));
+		super(properties.mapColor(MapColor.SNOW).sound(SoundType.METAL).strength(24f, 89f).requiresCorrectToolForDrops().pushReaction(PushReaction.IMMOVEABLE));
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));
 	}
 
@@ -77,6 +79,11 @@ public class SecurestorageblockBlock extends Block implements EntityBlock {
 	public MenuProvider getMenuProvider(BlockState state, Level worldIn, BlockPos pos) {
 		BlockEntity tileEntity = worldIn.getBlockEntity(pos);
 		return tileEntity instanceof MenuProvider menuProvider ? menuProvider : null;
+	}
+
+	@Override
+	public Class<? extends AbstractContainerMenu> getBoundMenuClass() {
+		return DoubleSecureStoorafeBlockGuiMenu.class;
 	}
 
 	@Override

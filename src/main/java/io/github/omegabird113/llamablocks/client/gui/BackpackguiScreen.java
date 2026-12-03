@@ -28,8 +28,8 @@ public class BackpackguiScreen extends AbstractContainerScreen<BackpackguiMenu> 
 	private Button button_x;
 	private static final Identifier BACKGROUND = Identifier.parse("llamamod:textures/screens/backpackgui.png");
 
-	public BackpackguiScreen(BackpackguiMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 174, 156);
+	public BackpackguiScreen(BackpackguiMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 174, 156);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

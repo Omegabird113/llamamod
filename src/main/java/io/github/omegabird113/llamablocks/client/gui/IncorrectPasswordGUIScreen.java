@@ -29,8 +29,8 @@ public class IncorrectPasswordGUIScreen extends AbstractContainerScreen<Incorrec
 	private static final Identifier BACKGROUND = Identifier.parse("llamamod:textures/screens/incorrect_password_gui.png");
 	private static final Identifier IMAGE_0 = Identifier.parse("llamamod:textures/screens/error.png");
 
-	public IncorrectPasswordGUIScreen(IncorrectPasswordGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 164, 50);
+	public IncorrectPasswordGUIScreen(IncorrectPasswordGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 164, 50);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

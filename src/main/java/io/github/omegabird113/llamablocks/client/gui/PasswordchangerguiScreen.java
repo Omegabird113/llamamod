@@ -36,8 +36,8 @@ public class PasswordchangerguiScreen extends AbstractContainerScreen<Passwordch
 	private static final Identifier BACKGROUND = Identifier.parse("llamamod:textures/screens/passwordchangergui.png");
 	private static final Identifier IMAGE_0 = Identifier.parse("llamamod:textures/screens/warning.png");
 
-	public PasswordchangerguiScreen(PasswordchangerguiMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 134, 108);
+	public PasswordchangerguiScreen(PasswordchangerguiMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 134, 108);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

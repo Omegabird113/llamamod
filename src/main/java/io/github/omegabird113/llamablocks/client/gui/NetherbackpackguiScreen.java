@@ -32,8 +32,8 @@ public class NetherbackpackguiScreen extends AbstractContainerScreen<Netherbackp
 	private Button button_delete_items;
 	private static final Identifier BACKGROUND = Identifier.parse("llamamod:textures/screens/netherbackpackgui.png");
 
-	public NetherbackpackguiScreen(NetherbackpackguiMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 174, 190);
+	public NetherbackpackguiScreen(NetherbackpackguiMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 174, 190);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

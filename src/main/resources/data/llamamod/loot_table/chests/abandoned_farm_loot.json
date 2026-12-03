@@ -3,10 +3,12 @@
   "pools": [
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 3,
         "max": 4
       },
       "bonus_rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 2
       },
@@ -15,10 +17,11 @@
           "type": "minecraft:item",
           "name": "minecraft:copper_ingot",
           "weight": 16,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 12
               }
@@ -29,10 +32,11 @@
           "type": "minecraft:item",
           "name": "minecraft:gold_ingot",
           "weight": 15,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 3
               }
@@ -43,10 +47,11 @@
           "type": "minecraft:item",
           "name": "minecraft:iron_ingot",
           "weight": 17,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -57,10 +62,11 @@
           "type": "minecraft:item",
           "name": "minecraft:stick",
           "weight": 23,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 6
               }
@@ -71,9 +77,9 @@
           "type": "minecraft:item",
           "name": "minecraft:wooden_hoe",
           "weight": 9,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -82,14 +88,15 @@
           "type": "minecraft:item",
           "name": "minecraft:stone_hoe",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 24
               }
@@ -100,14 +107,15 @@
           "type": "minecraft:item",
           "name": "minecraft:copper_hoe",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 0,
                 "max": 29
               }
@@ -118,9 +126,9 @@
           "type": "minecraft:item",
           "name": "minecraft:iron_horse_armor",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -129,10 +137,11 @@
           "type": "minecraft:item",
           "name": "minecraft:wheat_seeds",
           "weight": 13,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 9,
                 "max": 14
               }
@@ -143,10 +152,11 @@
           "type": "minecraft:item",
           "name": "minecraft:diamond",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -157,10 +167,11 @@
           "type": "minecraft:item",
           "name": "minecraft:dirt",
           "weight": 7,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 8
               }
@@ -171,10 +182,11 @@
           "type": "minecraft:item",
           "name": "minecraft:leather",
           "weight": 11,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 4
               }
@@ -185,10 +197,11 @@
           "type": "minecraft:item",
           "name": "minecraft:melon_seeds",
           "weight": 7,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 4
               }
@@ -199,9 +212,9 @@
           "type": "minecraft:item",
           "name": "minecraft:wild_armor_trim_smithing_template",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -210,10 +223,11 @@
           "type": "minecraft:item",
           "name": "minecraft:pumpkin_seeds",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 3
               }
@@ -224,14 +238,15 @@
           "type": "minecraft:item",
           "name": "minecraft:stone_pickaxe",
           "weight": 4,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 13,
                 "max": 20
               }
@@ -242,14 +257,15 @@
           "type": "minecraft:item",
           "name": "minecraft:enchanted_book",
           "weight": 16,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 17,
                 "max": 30
               }
@@ -260,10 +276,11 @@
           "type": "minecraft:item",
           "name": "minecraft:clay_ball",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 5
               }
@@ -274,9 +291,9 @@
           "type": "minecraft:item",
           "name": "minecraft:music_disc_cat",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -285,9 +302,9 @@
           "type": "minecraft:item",
           "name": "minecraft:music_disc_mall",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -296,9 +313,9 @@
           "type": "minecraft:item",
           "name": "minecraft:music_disc_chirp",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -307,6 +324,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 4,
         "max": 5
       },
@@ -315,10 +333,11 @@
           "type": "minecraft:item",
           "name": "llamamod:banana_plant",
           "weight": 44,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 3
               }
@@ -329,10 +348,11 @@
           "type": "minecraft:item",
           "name": "llamamod:farm_scraps",
           "weight": 19,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 5,
                 "max": 22
               }
@@ -343,9 +363,9 @@
           "type": "minecraft:item",
           "name": "llamamod:password_changer",
           "weight": 11,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -354,9 +374,9 @@
           "type": "minecraft:item",
           "name": "llamamod:backpack",
           "weight": 16,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -365,10 +385,11 @@
           "type": "minecraft:item",
           "name": "llamamod:golden_banana_upgrade",
           "weight": 5,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -379,9 +400,9 @@
           "type": "minecraft:item",
           "name": "llamamod:acid_bucket",
           "weight": 7,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -390,10 +411,11 @@
           "type": "minecraft:item",
           "name": "llamamod:golden_banana",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -404,9 +426,9 @@
           "type": "minecraft:item",
           "name": "llamamod:netherite_backpack",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -415,9 +437,9 @@
           "type": "minecraft:item",
           "name": "llamamod:computer",
           "weight": 2,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -426,9 +448,9 @@
           "type": "minecraft:item",
           "name": "llamamod:diamond_bannana",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -437,10 +459,11 @@
           "type": "minecraft:item",
           "name": "llamamod:banana",
           "weight": 23,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 4,
                 "max": 9
               }
@@ -451,6 +474,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 2,
         "max": 3
       },
@@ -459,10 +483,11 @@
           "type": "minecraft:item",
           "name": "llamamod:red_bricks",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -473,10 +498,11 @@
           "type": "minecraft:item",
           "name": "llamamod:orange_bricks",
           "weight": 11,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -487,10 +513,11 @@
           "type": "minecraft:item",
           "name": "llamamod:green_bricks",
           "weight": 13,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -501,10 +528,11 @@
           "type": "minecraft:item",
           "name": "llamamod:light_blue_bricks",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -515,10 +543,11 @@
           "type": "minecraft:item",
           "name": "llamamod:blue_bricks",
           "weight": 11,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -529,10 +558,11 @@
           "type": "minecraft:item",
           "name": "llamamod:magenta_bricks",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -543,10 +573,11 @@
           "type": "minecraft:item",
           "name": "llamamod:pink_bricks",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -557,10 +588,11 @@
           "type": "minecraft:item",
           "name": "llamamod:brown_bricks",
           "weight": 12,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -571,10 +603,11 @@
           "type": "minecraft:item",
           "name": "llamamod:black_bricks",
           "weight": 9,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -585,10 +618,11 @@
           "type": "minecraft:item",
           "name": "llamamod:tiles",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -599,10 +633,11 @@
           "type": "minecraft:item",
           "name": "llamamod:ceiling_tiles",
           "weight": 5,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -613,10 +648,11 @@
           "type": "minecraft:item",
           "name": "llamamod:white_bricks",
           "weight": 19,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -627,10 +663,11 @@
           "type": "minecraft:item",
           "name": "llamamod:light_gray_bricks",
           "weight": 20,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -641,10 +678,11 @@
           "type": "minecraft:item",
           "name": "llamamod:gray_bricks",
           "weight": 21,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -655,10 +693,11 @@
           "type": "minecraft:item",
           "name": "llamamod:lime_bricks",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -669,10 +708,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cyan_bricks",
           "weight": 9,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -683,10 +723,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cherry_bricks",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -697,10 +738,11 @@
           "type": "minecraft:item",
           "name": "llamamod:purple_bricks",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -711,10 +753,11 @@
           "type": "minecraft:item",
           "name": "llamamod:light_gray_large_tile",
           "weight": 15,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -725,10 +768,11 @@
           "type": "minecraft:item",
           "name": "llamamod:gray_large_tile",
           "weight": 17,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -739,10 +783,11 @@
           "type": "minecraft:item",
           "name": "llamamod:black_large_tile",
           "weight": 16,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -753,10 +798,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_black_bricks",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -767,10 +813,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_gray_bricks",
           "weight": 24,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -781,10 +828,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_brown_bricks",
           "weight": 27,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -795,10 +843,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_lime_bricks",
           "weight": 8,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -809,10 +858,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_magenta_bricks",
           "weight": 7,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -823,10 +873,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_teal_bricks",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -837,10 +888,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_white_large_tile",
           "weight": 16,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -851,10 +903,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_light_gray_large_tile",
           "weight": 18,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -865,10 +918,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_gray_large_tile",
           "weight": 14,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -879,10 +933,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_black_large_tile",
           "weight": 11,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -893,10 +948,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_red_large_tile",
           "weight": 12,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -907,10 +963,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_purple_large_tile",
           "weight": 7,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -921,10 +978,11 @@
           "type": "minecraft:item",
           "name": "llamamod:gray_brick_slab",
           "weight": 21,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -935,10 +993,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_pink_large_tile_slab",
           "weight": 5,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -949,10 +1008,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cracked_brown_brick_slab",
           "weight": 11,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -963,10 +1023,11 @@
           "type": "minecraft:item",
           "name": "llamamod:purple_brick_slab",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -977,10 +1038,11 @@
           "type": "minecraft:item",
           "name": "llamamod:white_light",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -991,10 +1053,11 @@
           "type": "minecraft:item",
           "name": "llamamod:light_gray_light",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1005,10 +1068,11 @@
           "type": "minecraft:item",
           "name": "llamamod:gray_light",
           "weight": 5,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1019,10 +1083,11 @@
           "type": "minecraft:item",
           "name": "llamamod:black_light",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1033,10 +1098,11 @@
           "type": "minecraft:item",
           "name": "llamamod:brown_light",
           "weight": 13,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1047,10 +1113,11 @@
           "type": "minecraft:item",
           "name": "llamamod:red_light",
           "weight": 4,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1061,10 +1128,11 @@
           "type": "minecraft:item",
           "name": "llamamod:orange_light",
           "weight": 8,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1075,10 +1143,11 @@
           "type": "minecraft:item",
           "name": "llamamod:yellow_light",
           "weight": 5,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1089,10 +1158,11 @@
           "type": "minecraft:item",
           "name": "llamamod:lime_light",
           "weight": 4,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1103,10 +1173,11 @@
           "type": "minecraft:item",
           "name": "llamamod:green_light",
           "weight": 9,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1117,10 +1188,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cyan_light",
           "weight": 2,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1131,10 +1203,11 @@
           "type": "minecraft:item",
           "name": "llamamod:light_blue_light",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1145,10 +1218,11 @@
           "type": "minecraft:item",
           "name": "llamamod:blue_light",
           "weight": 7,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1159,10 +1233,11 @@
           "type": "minecraft:item",
           "name": "llamamod:purple_light",
           "weight": 8,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1173,10 +1248,11 @@
           "type": "minecraft:item",
           "name": "llamamod:magenta_light",
           "weight": 9,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1187,10 +1263,11 @@
           "type": "minecraft:item",
           "name": "llamamod:pink_light",
           "weight": 7,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1201,10 +1278,11 @@
           "type": "minecraft:item",
           "name": "llamamod:yellow_brick_fence",
           "weight": 8,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1215,10 +1293,11 @@
           "type": "minecraft:item",
           "name": "llamamod:industrial_large_tile",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1229,10 +1308,11 @@
           "type": "minecraft:item",
           "name": "llamamod:industrial_light",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }
@@ -1243,10 +1323,11 @@
           "type": "minecraft:item",
           "name": "llamamod:cherry_light",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 8,
                 "max": 16
               }

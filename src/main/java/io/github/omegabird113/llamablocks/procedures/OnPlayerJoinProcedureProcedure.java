@@ -34,8 +34,8 @@ public class OnPlayerJoinProcedureProcedure {
 		LlamamodMod.LOGGER.debug("LlamaBlocks Procedure \"onPlayerJoin\" executed, as a player has joined world.");
 		if ((world instanceof ServerLevel _serverLevelGR1 && _serverLevelGR1.getGameRules().get(LlamamodModGameRules.GIVE_ALL_RECIPES.get())) == true) {
 			if (world instanceof ServerLevel _level)
-				_level.getServer().getCommands().performPrefixedCommand(
-						new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(), "recipe give @a *");
+				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, Component.literal(""), _level.getServer()).withSuppressedOutput(),
+						"recipe give @a *");
 			LlamamodMod.LOGGER.debug("All recipe given to all players.");
 		}
 	}

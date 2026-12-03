@@ -32,8 +32,8 @@ public class DoubleSecureStoorafeBlockGuiScreen extends AbstractContainerScreen<
 	private Button button_close;
 	private static final Identifier BACKGROUND = Identifier.parse("llamamod:textures/screens/double_secure_stoorafe_block_gui.png");
 
-	public DoubleSecureStoorafeBlockGuiScreen(DoubleSecureStoorafeBlockGuiMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 174, 229);
+	public DoubleSecureStoorafeBlockGuiScreen(DoubleSecureStoorafeBlockGuiMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 174, 229);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

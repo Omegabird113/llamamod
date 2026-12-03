@@ -33,8 +33,8 @@ public class AuthGUIScreen extends AbstractContainerScreen<AuthGUIMenu> implemen
 	private static final Identifier BACKGROUND = Identifier.parse("llamamod:textures/screens/auth_gui.png");
 	private static final Identifier IMAGE_0 = Identifier.parse("llamamod:textures/screens/my-levae_the_password_feild_empty_if_you_havent_yet_configured_a_password..png");
 
-	public AuthGUIScreen(AuthGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 130, 76);
+	public AuthGUIScreen(AuthGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 130, 76);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

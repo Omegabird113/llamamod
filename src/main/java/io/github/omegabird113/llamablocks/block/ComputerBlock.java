@@ -14,22 +14,25 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.context.BlockPlaceContext;
+import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
+import io.github.omegabird113.llamablocks.world.inventory.ComputerguiMenu;
 import io.github.omegabird113.llamablocks.procedures.OpenAuthGUIProcedureProcedure;
 import io.github.omegabird113.llamablocks.procedures.ComputerEmittedRedstonePowerProcedure;
+import io.github.omegabird113.llamablocks.init.LlamamodModMenus;
 import io.github.omegabird113.llamablocks.block.entity.ComputerBlockEntity;
 
-public class ComputerBlock extends Block implements EntityBlock {
+public class ComputerBlock extends Block implements EntityBlock, LlamamodModMenus.BoundBlock {
 	public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
 	public static final IntegerProperty POWER = BlockStateProperties.POWER;
 
 	public ComputerBlock(BlockBehaviour.Properties properties) {
-		super(properties.mapColor(MapColor.COLOR_BLACK).sound(SoundType.METAL).strength(6.65f, 14.5f).lightLevel(blockstate -> 5).requiresCorrectToolForDrops().pushReaction(PushReaction.BLOCK));
+		super(properties.mapColor(MapColor.COLOR_BLACK).sound(SoundType.METAL).strength(6.65f, 14.5f).lightLevel(blockstate -> 5).requiresCorrectToolForDrops().pushReaction(PushReaction.IMMOVEABLE));
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(POWER, 0));
 	}
 
@@ -75,12 +78,7 @@ public class ComputerBlock extends Block implements EntityBlock {
 	}
 
 	@Override
-	public int getFireSpreadSpeed(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 24;
-	}
-
-	@Override
-	public boolean canConnectRedstone(BlockState state, BlockGetter world, BlockPos pos, Direction side) {
+	protected boolean shouldRedstoneWireConnectTo(BlockState state, BlockGetter world, BlockPos pos, Direction side) {
 		return true;
 	}
 
@@ -102,6 +100,11 @@ public class ComputerBlock extends Block implements EntityBlock {
 	public MenuProvider getMenuProvider(BlockState state, Level worldIn, BlockPos pos) {
 		BlockEntity tileEntity = worldIn.getBlockEntity(pos);
 		return tileEntity instanceof MenuProvider menuProvider ? menuProvider : null;
+	}
+
+	@Override
+	public Class<? extends AbstractContainerMenu> getBoundMenuClass() {
+		return ComputerguiMenu.class;
 	}
 
 	@Override

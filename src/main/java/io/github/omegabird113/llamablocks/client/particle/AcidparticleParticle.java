@@ -41,6 +41,7 @@ public class AcidparticleParticle extends SingleQuadParticle {
 		this.zd = vz * 0;
 		this.angularVelocity = 0.3f;
 		this.angularAcceleration = 0.15f;
+		this.setSprite(spriteSet.get(this.random));
 	}
 
 	@Override
