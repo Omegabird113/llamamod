@@ -51,7 +51,7 @@ I wanted a versioning system that met these requirements:
 - Newer versions, when sorted as strings, would have newer versions come after older ones
 - It could track changes like commits do before having a git repo
 
-# System 2 - Various Different Names of SemVer-ish Versions
+## System 3 - Various Different Names of SemVer-ish Versions
 The 3rd LlamaBlocks version system produced versions in the format `x.y.z` or `x.y.z-s` where:
 
 | Segment | Meaning                                                 | Examples                                                                         |
