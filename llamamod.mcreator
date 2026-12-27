@@ -39702,6 +39702,10 @@
     "STRUCTURES:minecraft:cats_spawn_in": [
       "CUSTOM:AbandonedFarm"
     ],
+    "ITEMS:mod:enchantable/reach": [
+      "TAG:minecraft:enchantable/mining",
+      "TAG:minecraft:enchantable/sword"
+    ],
     "BLOCKS:minecraft:replaceable": [
       "~Acid@CUSTOM:Acid",
       "~Bannanaplant@CUSTOM:Bannanaplant"
@@ -42144,10 +42148,6 @@
       "~BananaMountain@CUSTOM:BananaMountain",
       "~AbandonedExploration@CUSTOM:AbandonedExploration",
       "~WildAcidLake@CUSTOM:WildAcidLake"
-    ],
-    "ITEMS:mod:enchantable/reach": [
-      "TAG:minecraft:enchantable/mining",
-      "TAG:minecraft:enchantable/sword"
     ],
     "ENCHANTMENTS:minecraft:on_random_loot": [
       "~FastAttack@CUSTOM:FastAttack",
