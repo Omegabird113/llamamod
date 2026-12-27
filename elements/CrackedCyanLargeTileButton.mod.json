@@ -4,10 +4,10 @@
   "definition": {
     "texture": "cracked_cyan_large_tiles",
     "textureTop": "cracked_cyan_large_tiles",
-    "textureLeft": "large_tile",
+    "textureLeft": "",
     "textureFront": "cracked_cyan_large_tiles",
-    "textureRight": "large_tile",
-    "textureBack": "large_tile",
+    "textureRight": "",
+    "textureBack": "",
     "renderType": 11,
     "customModelName": "Single texture",
     "rotationMode": 0,
@@ -21,7 +21,6 @@
     "particleTexture": "",
     "blockBase": "Button",
     "blockSetType": "STONE",
-    "pottedPlant": "",
     "leavesParticleChance": 0.0,
     "tintType": "No tint",
     "isItemTinted": false,
@@ -41,7 +40,7 @@
       }
     ],
     "customProperties": [],
-    "name": "Cracked Cyan Large Tile Pressure Button",
+    "name": "Cracked Cyan Large Tile Button",
     "specialInformation": {
       "fixedValue": []
     },

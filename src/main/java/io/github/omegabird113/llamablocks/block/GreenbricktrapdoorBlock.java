@@ -8,6 +8,6 @@ import net.minecraft.world.level.block.SoundType;
 
 public class GreenbricktrapdoorBlock extends TrapDoorBlock {
 	public GreenbricktrapdoorBlock(BlockBehaviour.Properties properties) {
-		super(BlockSetType.STONE, properties.mapColor(MapColor.COLOR_GREEN).sound(SoundType.METAL).strength(2f, 6f));
+		super(BlockSetType.STONE, properties.mapColor(MapColor.COLOR_GREEN).sound(SoundType.METAL).strength(2f, 6f).requiresCorrectToolForDrops());
 	}
 }

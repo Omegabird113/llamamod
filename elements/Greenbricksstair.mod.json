@@ -4,10 +4,10 @@
   "definition": {
     "texture": "green_brick",
     "textureTop": "green_brick",
-    "textureLeft": "darkgreen_bircks_x32",
+    "textureLeft": "",
     "textureFront": "green_brick",
-    "textureRight": "darkgreen_bircks_x32",
-    "textureBack": "darkgreen_bircks_x32",
+    "textureRight": "",
+    "textureBack": "",
     "renderType": 11,
     "customModelName": "Single texture",
     "rotationMode": 0,
@@ -21,7 +21,6 @@
     "particleTexture": "",
     "blockBase": "Stairs",
     "blockSetType": "OAK",
-    "pottedPlant": "",
     "leavesParticleChance": 0.0,
     "tintType": "No tint",
     "isItemTinted": false,
@@ -41,7 +40,7 @@
       }
     ],
     "customProperties": [],
-    "name": "Green Bricks Stairs",
+    "name": "Green Brick Stairs",
     "specialInformation": {
       "fixedValue": []
     },
@@ -62,7 +61,7 @@
     "xpAmountMin": 0,
     "xpAmountMax": 0,
     "useLootTableForDrops": false,
-    "requiresCorrectTool": false,
+    "requiresCorrectTool": true,
     "enchantPowerBonus": 0.0,
     "plantsGrowOn": false,
     "canRedstoneConnect": false,

@@ -4,10 +4,10 @@
   "definition": {
     "texture": "cherry_large_tile",
     "textureTop": "cherry_large_tile",
-    "textureLeft": "large_tile",
+    "textureLeft": "",
     "textureFront": "cherry_large_tile",
-    "textureRight": "large_tile",
-    "textureBack": "large_tile",
+    "textureRight": "",
+    "textureBack": "",
     "renderType": 11,
     "customModelName": "Single texture",
     "rotationMode": 0,
@@ -21,7 +21,6 @@
     "particleTexture": "",
     "blockBase": "Button",
     "blockSetType": "STONE",
-    "pottedPlant": "",
     "leavesParticleChance": 0.0,
     "tintType": "No tint",
     "isItemTinted": false,
@@ -41,7 +40,7 @@
       }
     ],
     "customProperties": [],
-    "name": "Cherry Large Plate Button",
+    "name": "Cherry Large Tile Button",
     "specialInformation": {
       "fixedValue": []
     },

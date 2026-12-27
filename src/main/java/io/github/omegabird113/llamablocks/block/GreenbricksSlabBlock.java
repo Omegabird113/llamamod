@@ -7,6 +7,6 @@ import net.minecraft.world.level.block.SlabBlock;
 
 public class GreenbricksSlabBlock extends SlabBlock {
 	public GreenbricksSlabBlock(BlockBehaviour.Properties properties) {
-		super(properties.mapColor(MapColor.COLOR_GREEN).sound(SoundType.METAL).strength(2f, 6f));
+		super(properties.mapColor(MapColor.COLOR_GREEN).sound(SoundType.METAL).strength(2f, 6f).requiresCorrectToolForDrops());
 	}
 }

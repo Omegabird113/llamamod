@@ -4,10 +4,10 @@
   "definition": {
     "texture": "cracked_teal_bricks",
     "textureTop": "cracked_teal_bricks",
-    "textureLeft": "pinkbricks_x32",
+    "textureLeft": "",
     "textureFront": "cracked_teal_bricks",
-    "textureRight": "pinkbricks_x32",
-    "textureBack": "pinkbricks_x32",
+    "textureRight": "",
+    "textureBack": "",
     "renderType": 11,
     "customModelName": "Single texture",
     "rotationMode": 0,
@@ -21,7 +21,6 @@
     "particleTexture": "",
     "blockBase": "Button",
     "blockSetType": "STONE",
-    "pottedPlant": "",
     "leavesParticleChance": 0.0,
     "tintType": "No tint",
     "isItemTinted": false,
@@ -41,7 +40,7 @@
       }
     ],
     "customProperties": [],
-    "name": "Cracked Teal Brick Pressure Button",
+    "name": "Cracked Teal Brick Button",
     "specialInformation": {
       "fixedValue": []
     },
