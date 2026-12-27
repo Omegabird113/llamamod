@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "enchantment",
+  "definition": {
+    "name": "Reach",
+    "supportedSlots": "hand",
+    "weight": 1,
+    "anvilCost": 6,
+    "maxLevel": 3,
+    "damageModifier": 0,
+    "incompatibleEnchantments": [],
+    "supportedItems": [
+      "TAG:mod:enchantable/reach"
+    ],
+    "isTreasureEnchantment": true,
+    "isCurse": false,
+    "canGenerateInLootTables": true,
+    "canVillagerTrade": false,
+    "effectsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"enchantment_effects_start\" deletable=\"false\" x=\"40\" y=\"166\"><next><block type=\"ench_component_attributes\"><statement name=\"attribute_modifiers\"><block type=\"attribute_effect\"><field name=\"attribute\">BLOCK_REACH</field><field name=\"operation\">add_value</field><value name=\"amount\"><block type=\"level_based_value_lookup\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"3\"></mutation><field name=\"value0\">3</field><field name=\"value1\">7</field><field name=\"value2\">13</field><value name=\"fallback\"><block type=\"math_number\"><field name=\"NUM\">21</field></block></value></block></value><next><block type=\"attribute_effect\"><field name=\"attribute\">ENTITY_REACH</field><field name=\"operation\">add_value</field><value name=\"amount\"><block type=\"level_based_value_lookup\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"3\"></mutation><field name=\"value0\">1</field><field name=\"value1\">4</field><field name=\"value2\">10</field><value name=\"fallback\"><block type=\"math_number\"><field name=\"NUM\">19</field></block></value></block></value></block></next></block></statement></block></next></block></xml>"
+  }
+}

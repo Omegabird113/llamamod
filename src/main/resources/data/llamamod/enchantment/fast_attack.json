@@ -1,0 +1,35 @@
+{
+  "description": {
+    "translate": "enchantment.llamamod.fast_attack"
+  },
+  "supported_items": "#minecraft:enchantable/weapon",
+  "weight": 1,
+  "max_level": 2,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 6,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 5,
+  "slots": [
+    "mainhand"
+  ],
+  "exclusive_set": [],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "attribute": "minecraft:attack_speed",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 1.6,
+          "per_level_above_first": 0.9
+        },
+        "operation": "add_multiplied_base",
+        "id": "llamamod:enchantment.fast_attack_1"
+      }
+    ]
+  }
+}

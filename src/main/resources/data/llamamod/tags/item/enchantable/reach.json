@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:enchantable/sword",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/mining",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "description": {
+    "translate": "enchantment.llamamod.reach"
+  },
+  "supported_items": "#llamamod:enchantable/reach",
+  "weight": 1,
+  "max_level": 3,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 6,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 6,
+  "slots": [
+    "hand"
+  ],
+  "exclusive_set": [],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "attribute": "minecraft:block_interaction_range",
+        "amount": {
+          "type": "minecraft:lookup",
+          "values": [
+            3,
+            7,
+            13
+          ],
+          "fallback": 21
+        },
+        "operation": "add_value",
+        "id": "llamamod:enchantment.reach_1"
+      },
+      {
+        "attribute": "minecraft:entity_interaction_range",
+        "amount": {
+          "type": "minecraft:lookup",
+          "values": [
+            1,
+            4,
+            10
+          ],
+          "fallback": 19
+        },
+        "operation": "add_value",
+        "id": "llamamod:enchantment.reach_3"
+      }
+    ]
+  }
+}

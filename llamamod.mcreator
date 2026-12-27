@@ -38793,6 +38793,32 @@
         ]
       },
       "path": "~/Paintings"
+    },
+    {
+      "name": "Reach",
+      "type": "enchantment",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reach",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/llamamod/enchantment/reach.json"
+        ]
+      },
+      "path": "~/Enchantments"
+    },
+    {
+      "name": "FastAttack",
+      "type": "enchantment",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fast_attack",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/llamamod/enchantment/fast_attack.json"
+        ]
+      },
+      "path": "~/Enchantments"
     }
   ],
   "variable_elements": [],
@@ -42118,6 +42144,18 @@
       "~BananaMountain@CUSTOM:BananaMountain",
       "~AbandonedExploration@CUSTOM:AbandonedExploration",
       "~WildAcidLake@CUSTOM:WildAcidLake"
+    ],
+    "ITEMS:mod:enchantable/reach": [
+      "TAG:minecraft:enchantable/mining",
+      "TAG:minecraft:enchantable/sword"
+    ],
+    "ENCHANTMENTS:minecraft:on_random_loot": [
+      "~FastAttack@CUSTOM:FastAttack",
+      "~Reach@CUSTOM:Reach"
+    ],
+    "ENCHANTMENTS:minecraft:treasure": [
+      "~FastAttack@CUSTOM:FastAttack",
+      "~Reach@CUSTOM:Reach"
     ]
   },
   "tab_element_order": {
@@ -44496,7 +44534,9 @@
       "painting.llamamod.banana_mountain.title": "Banana Mountain",
       "painting.llamamod.banana_mountain.author": "Omegabird113",
       "painting.llamamod.rows_of_blocks.author": "Omegabird113",
-      "painting.llamamod.rows_of_blocks.title": "Rows Of Blocks"
+      "painting.llamamod.rows_of_blocks.title": "Rows Of Blocks",
+      "enchantment.llamamod.reach": "Reach",
+      "enchantment.llamamod.fast_attack": "Fast Attack"
     }
   },
   "metadata": {
@@ -45172,6 +45212,10 @@
       },
       {
         "name": "Paintings",
+        "children": []
+      },
+      {
+        "name": "Enchantments",
         "children": []
       }
     ]

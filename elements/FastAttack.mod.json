@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "enchantment",
+  "definition": {
+    "name": "Fast Attack",
+    "supportedSlots": "mainhand",
+    "weight": 1,
+    "anvilCost": 5,
+    "maxLevel": 2,
+    "damageModifier": 0,
+    "incompatibleEnchantments": [],
+    "supportedItems": [
+      "TAG:minecraft:enchantable/weapon"
+    ],
+    "isTreasureEnchantment": true,
+    "isCurse": false,
+    "canGenerateInLootTables": true,
+    "canVillagerTrade": false,
+    "effectsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"enchantment_effects_start\" deletable=\"false\" x=\"40\" y=\"80\"><next><block type=\"ench_component_attributes\"><statement name=\"attribute_modifiers\"><block type=\"attribute_effect\"><field name=\"attribute\">ATTACK_SPEED</field><field name=\"operation\">add_multiplied_base</field><value name=\"amount\"><block type=\"level_based_value_linear\"><field name=\"base\">1.6</field><field name=\"per_level_above_first\">0.9</field></block></value></block></statement></block></next></block></xml>"
+  }
+}
